@@ -27,14 +27,14 @@ makeRain(document.getElementById('closeRain'), 60);
       rect.setAttribute('x',x); rect.setAttribute('y',y);
       rect.setAttribute('width',cw-4); rect.setAttribute('height',ch-4);
       rect.setAttribute('rx',4);
-      rect.setAttribute('fill','rgba(54,197,240,0.06)');
-      rect.setAttribute('stroke','rgba(54,197,240,0.25)');
+      rect.setAttribute('fill','rgba(23,115,209,0.05)');
+      rect.setAttribute('stroke','rgba(23,115,209,0.30)');
       g.appendChild(rect);
       // flow arrow inside each cell
       const line=document.createElementNS(ns,'line');
       line.setAttribute('x1',x+10); line.setAttribute('y1',y+(ch-4)/2);
       line.setAttribute('x2',x+cw-14); line.setAttribute('y2',y+(ch-4)/2);
-      line.setAttribute('stroke','#2ee6c2'); line.setAttribute('stroke-width','2.5');
+      line.setAttribute('stroke','#0d9488'); line.setAttribute('stroke-width','2.5');
       line.setAttribute('marker-end','url(#arr)');
       line.setAttribute('stroke-dasharray','5 5');
       line.style.animation = `dash 1s linear infinite`;
